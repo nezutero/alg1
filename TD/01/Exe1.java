@@ -8,7 +8,7 @@ public class Exe1 {
         }
         return n + sommeDeUnAN(n - 1);
     }
-    
+
     // 4! = 4 * 3 * 2 * 1 = 24
     // 0! = 1
     // n! = 1 × 2 × · · · × (n − 1) × n
@@ -18,8 +18,6 @@ public class Exe1 {
         }
         return n * factorial(n - 1);
     }
-
-
 
     public static void main(String[] args) {
         System.out.println(sommeDeUnAN(4));
