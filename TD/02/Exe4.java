@@ -12,11 +12,15 @@ public class Exe4 {
         int gauche = mod(i - 1, tab.length);
         int droite = mod(i + 1, tab.length);
 
-        if (tab[i] <= tab[gauche] && tab[i] <= tab[droite]) {
-            return tab[i];
+        double cur = tab[i];
+        double prec = tab[gauche];
+        double suiv = tab[droite];
+
+        if (cur <= prec && cur <= suiv) {
+            return cur;
         }
 
-        if (tab[gauche] <= tab[droite]) {
+        if (prec <= suiv) {
             return descenteBille(tab, gauche);
         }
 
