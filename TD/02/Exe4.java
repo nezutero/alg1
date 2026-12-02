@@ -1,7 +1,11 @@
 public class Exe4 {
 
     public static int mod(int i, int n) {
-        return ((i % n) + n) % n;
+        int res = i % n;
+        if (res < 0) {
+            res += n;
+        }
+        return res;
     }
 
     public static double descenteBille(double[] tab, int i) {
